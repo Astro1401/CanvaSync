@@ -1,0 +1,35 @@
+import { createContext } from "react";
+
+const boardContext = createContext({
+  activeToolItem: "",
+  toolActionType: "",
+  elements: [],
+  selectedElementId: null,
+  canvasId: "",
+  canvasError: "",
+  canvasStatus: "",
+  viewport: { x: 0, y: 0, zoom: 1 },
+  history: [[]],
+  index: 0,
+  setCanvasId: () => {},
+  setElements: () => {},
+  setHistory: () => {},
+  selectTool: () => {},
+  deleteSelectedElement: () => {},
+  nudgeSelectedElement: () => {},
+  panViewport: () => {},
+  zoomViewport: () => {},
+  worldToScreen: () => ({ x: 0, y: 0 }),
+  generateDiagram: async () => {},
+  addStickyNote: () => {},
+  moveElement: () => {},
+  updateElementText: () => {},
+  boardMouseDownHandler: () => {},
+  changeToolHandler: () => {},
+  boardMouseMoveHandler: () => {},
+  boardMouseUpHandler: () => {},
+  isUserLoggedIn: false,
+  setUserLoginStatus: () => {},
+});
+
+export default boardContext;

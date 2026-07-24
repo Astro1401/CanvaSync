@@ -1,0 +1,15 @@
+.canvas-error {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  z-index: 30;
+  max-width: 420px;
+  transform: translateX(-50%);
+  border: 1px solid #fecaca;
+  border-radius: 10px;
+  background: #fff1f2;
+  color: #991b1b;
+  font-size: 14px;
+  box-shadow: 0 12px 28px rgba(127, 29, 29, 0.12);
+  padding: 10px 14px;
+}

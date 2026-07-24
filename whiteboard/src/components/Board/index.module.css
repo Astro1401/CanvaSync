@@ -1,0 +1,38 @@
+.textElementBox {
+  position: absolute;
+  border: none;
+  background: transparent;
+  resize: none;
+  outline: none;
+  padding: 0;
+  margin: 0;
+  min-width: 20px;
+  min-height: 1.2em;
+  overflow: hidden;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-family: "Caveat", cursive;
+  line-height: 1.2;
+  z-index: 1000;
+}
+
+.textElementBox:focus {
+  border-bottom: 2px solid #2563eb;
+  box-shadow: 0 1px 0 0 #2563eb;
+}
+
+.stickyEditBox {
+  position: absolute;
+  z-index: 1000;
+  box-sizing: border-box;
+  border: 2px solid #2563eb;
+  border-radius: 14px;
+  outline: none;
+  resize: none;
+  background: rgba(253, 230, 138, 0.92);
+  box-shadow: 0 18px 38px rgba(15, 23, 42, 0.16);
+  color: #172033;
+  font-family: "Caveat", cursive;
+  line-height: 1.18;
+  padding: 18px;
+}

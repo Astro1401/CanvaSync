@@ -1,0 +1,42 @@
+services:
+  - type: web
+    name: canvasync-backend
+    env: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGO_URL
+        sync: false
+      - key: MONGO_DB_NAME
+        value: whiteboardUser
+      - key: JWT_SECRET
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-2.5-flash
+      - key: CORS_ORIGIN
+        value: https://canvasync-cquidrud4-krishnasoni10s-projects.vercel.app,https://canvasync-zeta.vercel.app
+      - key: GOOGLE_CLIENT_ID
+        sync: false
+      - key: GOOGLE_CLIENT_SECRET
+        sync: false
+      - key: GOOGLE_CALLBACK_URL
+        value: https://canvasync-qbcp.onrender.com/api/users/google/callback
+      - key: FRONTEND_URL
+        value: https://canvasync-cquidrud4-krishnasoni10s-projects.vercel.app
+
+  - type: web
+    name: canvasync-frontend
+    env: static
+    rootDir: whiteboard
+    buildCommand: npm install && npm run build
+    staticPublishPath: build
+    envVars:
+      - key: REACT_APP_API_BASE_URL
+        value: https://canvasync-qbcp.onrender.com
+      - key: REACT_APP_SOCKET_URL
+        value: https://canvasync-qbcp.onrender.com

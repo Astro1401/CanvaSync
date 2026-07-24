@@ -1,0 +1,294 @@
+.loginContainer {
+  min-height: 100vh;
+  box-sizing: border-box;
+  display: grid;
+  place-items: center;
+  background:
+    linear-gradient(rgba(15, 23, 42, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 23, 42, 0.035) 1px, transparent 1px),
+    radial-gradient(circle at 15% 18%, rgba(20, 184, 166, 0.18), transparent 28rem),
+    radial-gradient(circle at 85% 82%, rgba(37, 99, 235, 0.14), transparent 30rem),
+    #f7f8fb;
+  background-size: 30px 30px, 30px 30px, auto, auto, auto;
+  color: #111827;
+  padding: 28px;
+}
+
+.authShell {
+  width: min(980px, 100%);
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(340px, 0.92fr);
+  overflow: hidden;
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.78);
+  box-shadow: 0 30px 80px rgba(15, 23, 42, 0.16);
+  backdrop-filter: blur(24px);
+}
+
+.brandPanel {
+  position: relative;
+  min-height: 560px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
+  background:
+    linear-gradient(135deg, rgba(15, 23, 42, 0.96), rgba(30, 41, 59, 0.94)),
+    #0f172a;
+  color: #ffffff;
+  padding: 44px;
+}
+
+.brandPanel::before {
+  content: "";
+  position: absolute;
+  inset: 32px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 18px;
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.07) 1px, transparent 1px);
+  background-size: 32px 32px;
+  mask-image: linear-gradient(to bottom, transparent, black 24%, black);
+}
+
+.brandPanel > * {
+  position: relative;
+  z-index: 1;
+}
+
+.logoMark {
+  position: absolute;
+  top: 44px;
+  left: 44px;
+  width: 54px;
+  height: 54px;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.22);
+}
+
+.logoMark span {
+  position: absolute;
+  border-radius: 999px;
+}
+
+.logoMark span:nth-child(1) {
+  width: 26px;
+  height: 8px;
+  left: 14px;
+  top: 16px;
+  background: #14b8a6;
+}
+
+.logoMark span:nth-child(2) {
+  width: 8px;
+  height: 26px;
+  left: 16px;
+  top: 14px;
+  background: #2563eb;
+}
+
+.logoMark span:nth-child(3) {
+  width: 12px;
+  height: 12px;
+  right: 13px;
+  bottom: 13px;
+  background: #f59e0b;
+}
+
+.eyebrow,
+.formHeader p {
+  margin: 0 0 10px;
+  color: #14b8a6;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.brandPanel h1 {
+  margin: 0;
+  font-size: clamp(42px, 7vw, 70px);
+  line-height: 0.95;
+}
+
+.brandCopy {
+  max-width: 470px;
+  margin: 18px 0 0;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 17px;
+  line-height: 1.65;
+}
+
+.featureRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 28px;
+}
+
+.featureRow span {
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  color: rgba(255, 255, 255, 0.86);
+  font-size: 13px;
+  font-weight: 700;
+  padding: 8px 12px;
+}
+
+.formPanel {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-sizing: border-box;
+  min-height: 560px;
+  padding: 46px;
+}
+
+.formHeader {
+  margin-bottom: 22px;
+}
+
+.formHeader h2 {
+  margin: 0;
+  color: #0f172a;
+  font-size: 32px;
+  line-height: 1.1;
+}
+
+.formPanel > p {
+  color: #64748b;
+  font-size: 14px;
+  margin: 18px 0 0;
+  text-align: center;
+}
+
+.formPanel a {
+  color: #0f172a;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.loginForm {
+  display: flex;
+  flex-direction: column;
+}
+
+.loginForm input {
+  box-sizing: border-box;
+  width: 100%;
+  border: 1px solid #d7dde8;
+  border-radius: 12px;
+  background: #ffffff;
+  color: #111827;
+  font: inherit;
+  margin-bottom: 12px;
+  min-height: 48px;
+  padding: 12px 14px;
+}
+
+.loginForm input:focus {
+  border-color: #14b8a6;
+  box-shadow: 0 0 0 4px rgba(20, 184, 166, 0.14);
+  outline: none;
+}
+
+.loginForm button,
+.googleButton {
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 800;
+  min-height: 48px;
+  transition: background-color 160ms ease, transform 160ms ease,
+    box-shadow 160ms ease, border-color 160ms ease;
+}
+
+.loginForm button {
+  border: none;
+  background: #0f172a;
+  color: #ffffff;
+  box-shadow: 0 14px 30px rgba(15, 23, 42, 0.18);
+}
+
+.loginForm button:hover,
+.googleButton:hover {
+  transform: translateY(-1px);
+}
+
+.loginForm button:hover {
+  background: #111827;
+  box-shadow: 0 18px 36px rgba(15, 23, 42, 0.22);
+}
+
+.divider {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 10px;
+  align-items: center;
+  color: #64748b;
+  font-size: 13px;
+  margin: 16px 0;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  height: 1px;
+  background: #e2e8f0;
+}
+
+.googleButton {
+  box-sizing: border-box;
+  border: 1px solid #d7dde8;
+  background: #ffffff;
+  color: #111827;
+}
+
+.googleButton:hover {
+  border-color: #94a3b8;
+  background: #f8fafc;
+  box-shadow: 0 12px 24px rgba(15, 23, 42, 0.08);
+}
+
+@media (max-width: 820px) {
+  .authShell {
+    grid-template-columns: 1fr;
+  }
+
+  .brandPanel {
+    min-height: 320px;
+    padding: 34px;
+  }
+
+  .logoMark {
+    top: 34px;
+    left: 34px;
+  }
+
+  .formPanel {
+    min-height: auto;
+    padding: 34px;
+  }
+}
+
+@media (max-width: 520px) {
+  .loginContainer {
+    padding: 14px;
+  }
+
+  .brandPanel,
+  .formPanel {
+    padding: 26px;
+  }
+
+  .brandPanel h1 {
+    font-size: 42px;
+  }
+}

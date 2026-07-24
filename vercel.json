@@ -1,0 +1,10 @@
+{
+  "buildCommand": "cd whiteboard && npm install && npm run build",
+  "outputDirectory": "whiteboard/build",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
